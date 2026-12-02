@@ -4,7 +4,7 @@
   "version": "0.2.0",
   "uuid": "91758b31-5a15-5295-9e8c-f30720ae9cc6",
   "category": "games",
-  "description": "Keep the railway moving through an increasingly busy shift. Switch junctions to send each train to its matching station. Letters and shapes help you follow the routes as traffic picks up. Deliver 18 trains before three mistakes end the shift. Tap a junction or select it with the buttons. A shift takes about two minutes.\n\nSave and exit to continue later.\n\nFor Pebble Time 2 and Round 2. Touch requires firmware 4.33.2 or later; buttons remain available. By Luke Steuber.",
+  "description": "Keep the railway moving through an increasingly busy shift. Switch junctions to send each train to its matching station. Letters and shapes help you follow the routes as traffic picks up. Deliver 18 trains before three mistakes end the shift. Tap a junction or select it with the buttons. A shift takes about two minutes.\n\nSave and exit to continue later.\n\nFor Pebble Time 2 and Round 2. Touch requires firmware 4.33.2 or later; buttons remain available.",
   "releaseNotes": "Round results now explain the outcome and show totals. Replay takes one deliberate press or tap; unfinished games still ask before restarting.",
   "pbw": "release/train-dispatcher/0.2.0/train-dispatcher-0.2.0.pbw",
   "pbwSHA256": "baa7296465f847c7a8f665d08aef59405c836d68a20e89c50ca9e138eac6eed3",

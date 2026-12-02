@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Original 25px launcher silhouettes by Luke Steuber."""
+"""Original 25px launcher silhouettes."""
 from pathlib import Path
 import struct,zlib
 icons={

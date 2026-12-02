@@ -1,4 +1,4 @@
-# Pocket Arcade 0.3.1 verification
+# Pocket Arcade 0.3.1 historical verification
 
 All six PBWs passed their complete native input campaigns on emery and gabbro.
 Every report records the exact installed PBW SHA-256, checks, logs, and native
@@ -38,9 +38,10 @@ not measure dynamic portrait allocation or physical-watch runtime memory.
 portrait hash, and unchanged gameplay/save source checks. All versioned release
 checksums verify. The Time 2 Trains emulator initially refused its local
 connection before installation; its successful retry used the same PBW. That
-environment-only failure is retained in `emulator-launch-retry.log`.
+environment-only failure occurred before the successful native checks.
 
 Physical-watch readability, contrast, and runtime memory remain separate.
-This is a local candidate: no 0.3.1 upload or publication was performed. The
+These checks covered a local candidate and did not include upload or publication.
+See [current listing status](../../../store/0.4.0/README.md). The
 local catalog prefers Pocket Artillery; Crosswind remains a separate legacy
 identity and its external listing was not changed.

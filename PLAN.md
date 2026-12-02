@@ -1,7 +1,11 @@
-# Six-game completion contract
+# Historical six-game completion contract
 
-User objective: execute all six proposed concepts to completion. Native Pebble
+I set out to complete all six proposed concepts. Native Pebble
 apps are the intended deliverables, with buttons and touch on emery/gabbro.
+
+This plan records the September 10, 2026 work. Private-repository references and
+publication statements below describe that date. The source is now in
+`ambient-time/pebble-pocket-arcade`; see [current listing status](store/0.4.0/README.md).
 
 ## Required for every game
 
@@ -32,7 +36,7 @@ apps are the intended deliverables, with buttons and touch on emery/gabbro.
    moving/pushing into hazards, protect an objective for five turns, wins/losses
    and multiple solvable layouts.
 
-## Verified completion — 2026-09-10
+## Verified completion, 2026-09-10
 
 All six 0.1.0 games are implemented, packaged, and checked. The release PBWs
 were installed and driven on emery and gabbro; reports bind each run to the exact
@@ -54,13 +58,14 @@ restore. Shared menu drag, pause, and relaunch were exercised natively. Watch
 screenshots were visually inspected for layout and legibility on both shapes.
 
 Artifacts and evidence are under `release/`, with a local install page and one
-ZIP containing all six games. Source is in the private canonical repository
-`lukeslp/pebble-pocket-arcade`. No public discovery or store publication was done.
+ZIP containing all six games. At that time, source was in the private repository
+`lukeslp/pebble-pocket-arcade`. No public discovery or store publication was done
+during that work.
 
 Physical-watch validation remains unclaimed. Native emulator timing and policy
 success rates are engineering checks, not measurements of human play difficulty.
 
-## 0.2.0 result and replay pass — 2026-09-10
+## 0.2.0 result and replay pass, 2026-09-10
 
 Done: each game now explains its outcome and round totals. Finished rounds replay
 with one Select press or one intentional tap on the outlined row. Unfinished
@@ -84,7 +89,7 @@ Open: physical-watch testing. No store publication. Original 0.1.0 release
 folders and bundle remain intact. Current artifacts are under each game's
 `release/<game>/0.2.0/` folder and `release/pocket-arcade-0.2.0.zip`.
 
-## 0.3.0 readability pass — 2026-09-10
+## 0.3.0 readability pass, 2026-09-10
 
 Done: all six games share a bold 18-pixel minimum for compact labels and
 counters, 24-pixel body/action text, and 28-pixel short titles where they fit.
@@ -114,7 +119,7 @@ Open: physical-watch readability, contrast and gameplay checks. Version 0.3.0
 is a local candidate; the existing 0.2.0 Store drafts are unchanged. Artifacts are
 in `release/<game>/0.3.0/` and `release/pocket-arcade-0.3.0.zip`.
 
-## 0.3.1 About and local game preference — 2026-09-10
+## 0.3.1 About and local game preference, 2026-09-10
 
 Done: all six games have a compact About screen using Luke Steuber’s original
 96-pixel portrait and the installed version. Tap, Select, or Back returns to
@@ -138,5 +143,5 @@ each screen shape. One emulator launch refused its local connection before
 install; a fresh isolated retry passed with the same PBW.
 
 Open: physical-watch contrast, readability, and runtime memory. Artifacts are
-`release/<game>/0.3.1/` and `release/pocket-arcade-0.3.1.zip`. No 0.3.1 Store
+`release/<game>/0.3.1/`. No 0.3.1 Store
 upload, publication, or Git push was performed.

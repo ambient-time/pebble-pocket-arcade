@@ -1,4 +1,4 @@
-# Pocket Arcade 0.3.0 verification
+# Pocket Arcade 0.3.0 historical verification
 
 All six PBWs passed their complete native input campaigns on emery and gabbro.
 Each game's reports record the exact installed PBW SHA-256, checks, logs and
@@ -31,4 +31,5 @@ is in its versioned release folder. Closed-app time and game save formats are
 unchanged.
 
 Physical-watch readability and runtime memory measurements remain separate.
-No 0.3.0 upload or publication is implied; the existing Store drafts remain 0.2.0.
+No 0.3.0 upload or publication is implied. At the time of these checks, the Store
+drafts were 0.2.0; see [current listing status](../../../store/0.4.0/README.md).

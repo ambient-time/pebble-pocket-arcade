@@ -4,7 +4,7 @@
   "version": "0.2.0",
   "uuid": "1d97a4de-8e1a-543c-b6cc-42ed84749aa6",
   "category": "games",
-  "description": "Five crates. One battered tug. Bring the cargo home, then reach the exit before the clock or your hull runs out. Steer through drifting rocks, catch crates with your tether, and return them to the dock. Tap a destination or use the buttons to steer and thrust. A run has a 150-second limit.\n\nSave and exit to continue later.\n\nFor Pebble Time 2 and Round 2. Touch requires firmware 4.33.2 or later; buttons remain available. By Luke Steuber.",
+  "description": "Five crates. One battered tug. Bring the cargo home, then reach the exit before the clock or your hull runs out. Steer through drifting rocks, catch crates with your tether, and return them to the dock. Tap a destination or use the buttons to steer and thrust. A run has a 150-second limit.\n\nSave and exit to continue later.\n\nFor Pebble Time 2 and Round 2. Touch requires firmware 4.33.2 or later; buttons remain available.",
   "releaseNotes": "Round results now explain the outcome and show totals. Replay takes one deliberate press or tap; unfinished games still ask before restarting.",
   "pbw": "release/space-salvage/0.2.0/space-salvage-0.2.0.pbw",
   "pbwSHA256": "ded8b0405f17f17f2130a57b78470b151699d5e2b3174915852c37139a988cc4",

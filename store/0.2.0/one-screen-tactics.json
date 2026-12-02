@@ -4,7 +4,7 @@
   "version": "0.2.0",
   "uuid": "cff5b6fa-bd63-578c-ab4a-10548d0d7b74",
   "category": "games",
-  "description": "Five turns. Keep yourself and the beacon alive. Enemies show where they will strike, so study the marks, move out of danger, or shove an attacker into a pit. Tap a neighboring tile or choose a move with the buttons. Nothing moves until you act, and the whole battlefield fits on one screen.\n\nSave and exit to continue later.\n\nFor Pebble Time 2 and Round 2. Touch requires firmware 4.33.2 or later; buttons remain available. By Luke Steuber.",
+  "description": "Five turns. Keep yourself and the beacon alive. Enemies show where they will strike, so study the marks, move out of danger, or shove an attacker into a pit. Tap a neighboring tile or choose a move with the buttons. Nothing moves until you act, and the whole battlefield fits on one screen.\n\nSave and exit to continue later.\n\nFor Pebble Time 2 and Round 2. Touch requires firmware 4.33.2 or later; buttons remain available.",
   "releaseNotes": "Round results now explain the outcome and show totals. Replay takes one deliberate press or tap; unfinished games still ask before restarting.",
   "pbw": "release/one-screen-tactics/0.2.0/one-screen-tactics-0.2.0.pbw",
   "pbwSHA256": "410fc0dcbbd953ada7ddda9e82feba8797e2a618500e6be4a7db0511eca52aed",

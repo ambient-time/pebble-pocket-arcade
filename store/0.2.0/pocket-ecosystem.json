@@ -4,7 +4,7 @@
   "version": "0.2.0",
   "uuid": "28118ddd-5774-592c-92f3-1cd55e250d86",
   "category": "games",
-  "description": "A small habitat with hungry animals and changing seasons. Plant leaves, introduce grazers and hunters, and bring rain when the ground dries out. Keep the food chain and water in balance for 60 consecutive seconds to earn Balanced, then see how long it lasts. Your habitat pauses while the app is closed.\n\nSave and exit to continue later.\n\nFor Pebble Time 2 and Round 2. Touch requires firmware 4.33.2 or later; buttons remain available. By Luke Steuber.",
+  "description": "A small habitat with hungry animals and changing seasons. Plant leaves, introduce grazers and hunters, and bring rain when the ground dries out. Keep the food chain and water in balance for 60 consecutive seconds to earn Balanced, then see how long it lasts. Your habitat pauses while the app is closed.\n\nSave and exit to continue later.\n\nFor Pebble Time 2 and Round 2. Touch requires firmware 4.33.2 or later; buttons remain available.",
   "releaseNotes": "Round results now explain the outcome and show totals. Replay takes one deliberate press or tap; unfinished games still ask before restarting.",
   "pbw": "release/pocket-ecosystem/0.2.0/pocket-ecosystem-0.2.0.pbw",
   "pbwSHA256": "9f2650c973630106673ab77d6d22b3c5f92cfa4e5bc1fb934b3d4d322e6bb719",

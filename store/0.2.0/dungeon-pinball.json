@@ -4,7 +4,7 @@
   "version": "0.2.0",
   "uuid": "d5e62be8-ca14-548b-9406-d8e701ef275e",
   "category": "games",
-  "description": "Three dungeon chambers, two flippers, three balls. Break the skull bumpers, open each gate, and hit the boss to reach the next chamber. Time your flipper strikes to keep the ball alive. Use Up and Down, or touch the left and right sides. Clear all three chambers before your balls run out.\n\nSave and exit to continue later.\n\nFor Pebble Time 2 and Round 2. Touch requires firmware 4.33.2 or later; buttons remain available. By Luke Steuber.",
+  "description": "Three dungeon chambers, two flippers, three balls. Break the skull bumpers, open each gate, and hit the boss to reach the next chamber. Time your flipper strikes to keep the ball alive. Use Up and Down, or touch the left and right sides. Clear all three chambers before your balls run out.\n\nSave and exit to continue later.\n\nFor Pebble Time 2 and Round 2. Touch requires firmware 4.33.2 or later; buttons remain available.",
   "releaseNotes": "Round results now explain the outcome and show totals. Replay takes one deliberate press or tap; unfinished games still ask before restarting.",
   "pbw": "release/dungeon-pinball/0.2.0/dungeon-pinball-0.2.0.pbw",
   "pbwSHA256": "621f595902717aae35d894ee2185e4c7fbc1a2d156ca44899e539ef1716f719f",
